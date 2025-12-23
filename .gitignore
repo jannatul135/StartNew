@@ -1,5 +1,13 @@
-__ pycache__/
-*.pyc
-.env
-db.sqlite3
+# macOS
+.DS_Store
+
+# Python / Django
 venv/
+__pycache__/
+*.pyc
+
+# Django local dev DB
+db.sqlite3
+
+# Environment variables / secrets
+.env
