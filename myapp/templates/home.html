@@ -1,0 +1,23 @@
+<html lang = "en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" contant="width = device-width, initial-scale=1.0">
+    <title> HomePage </title>
+</head>
+<body> 
+    <header> 
+        <h1> Click </h1>
+    </header>
+
+
+    <h2 id="status"> {{ click }} </h2> <!-- Display the status message -->
+
+<form method="POST"> <!-- Calls the view function  call post-->
+    {% csrf_token %} <!-- CSRF token for security -->
+    <button type="submit">Click Me</button> <!-- Add a template button -->
+</form>
+{% if click %}
+    <p> {{ click }} </p> <!-- Display the message when button is clicked -->
+{% endif %}
+</body>
+</html>
